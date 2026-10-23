@@ -11,3 +11,5 @@ latest
 *.out
 .DS_Store
 .claude/
+config.bat
+node_modules
